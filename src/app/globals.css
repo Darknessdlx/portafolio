@@ -1,0 +1,250 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: var(--font-instrument-serif), Georgia, "Times New Roman", serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-foreground: var(--foreground);
+  --color-foreground-secondary: var(--foreground-secondary);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-accent: var(--accent);
+  --color-accent-bright: var(--accent-bright);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-ring: var(--ring);
+
+  --ease-editorial-out: var(--ease-out);
+  --ease-editorial-in-out: var(--ease-in-out);
+}
+
+:root,
+.dark {
+  --background: #000000;
+  --surface: #0a0a0d;
+  --surface-elevated: #111116;
+  --foreground: #ffffff;
+  --foreground-secondary: #a1a1aa;
+  --muted: #18181b;
+  --muted-foreground: #71717a;
+  --border: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.24);
+
+  --glass-bg: rgba(255, 255, 255, 0.08);
+  --glass-bg-hover: rgba(255, 255, 255, 0.15);
+  --glass-border: rgba(255, 255, 255, 0.14);
+  --glass-border-hover: rgba(255, 255, 255, 0.9);
+
+  --accent: #4f46e5;
+  --accent-bright: #6366f1;
+  --accent-glow: rgba(79, 70, 229, 0.3);
+  --indigo-ambient: #07041a;
+  --indigo-specular: #120b38;
+
+  --primary: #ffffff;
+  --primary-foreground: #000000;
+  --secondary: #141418;
+  --secondary-foreground: #ffffff;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --ring: #6366f1;
+
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+.light {
+  --background: #ffffff;
+  --surface: #f4f4f6;
+  --surface-elevated: #ffffff;
+  --foreground: #0a0a0a;
+  --foreground-secondary: #4b5563;
+  --muted: #f4f4f6;
+  --muted-foreground: #6b7280;
+  --border: rgba(10, 10, 10, 0.1);
+  --border-strong: rgba(10, 10, 10, 0.24);
+
+  --glass-bg: rgba(10, 10, 10, 0.05);
+  --glass-bg-hover: rgba(10, 10, 10, 0.1);
+  --glass-border: rgba(10, 10, 10, 0.12);
+  --glass-border-hover: rgba(10, 10, 10, 0.85);
+
+  --accent: #4f46e5;
+  --accent-bright: #4338ca;
+  --accent-glow: rgba(79, 70, 229, 0.16);
+  --indigo-ambient: #eef2ff;
+  --indigo-specular: #e0e7ff;
+
+  --primary: #0a0a0a;
+  --primary-foreground: #ffffff;
+  --secondary: #f4f4f6;
+  --secondary-foreground: #0a0a0a;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --ring: #4f46e5;
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+
+  html {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    overflow-x: hidden;
+    transition:
+      background-color 240ms var(--ease-out),
+      color 240ms var(--ease-out);
+  }
+
+  ::selection {
+    background-color: rgba(79, 70, 229, 0.35);
+    color: #ffffff;
+  }
+
+  .light ::selection {
+    background-color: rgba(79, 70, 229, 0.2);
+    color: #0a0a0a;
+  }
+}
+
+/* Lenis smooth scrolling integration */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped,
+html.scroll-locked,
+html.scroll-locked body {
+  overflow: hidden;
+}
+
+/* Editorial typography & Metalab surface helpers */
+.editorial-display {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  line-height: 0.94;
+  letter-spacing: -0.03em;
+}
+
+.glass-pill {
+  background-color: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  transition:
+    background-color 200ms var(--ease-out),
+    border-color 200ms var(--ease-out),
+    transform 160ms var(--ease-out),
+    color 200ms var(--ease-out);
+}
+
+.glass-pill:hover,
+.glass-pill:focus-visible {
+  background-color: var(--glass-bg-hover);
+  border-color: var(--glass-border-hover);
+}
+
+.indigo-ambient-glow {
+  background: radial-gradient(
+    ellipse 60% 50% at 50% 50%,
+    rgba(79, 70, 229, 0.22) 0%,
+    rgba(18, 11, 56, 0.14) 40%,
+    rgba(0, 0, 0, 0) 75%
+  );
+}
+
+.hairline {
+  border-color: var(--border);
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ATS-friendly print stylesheet for /cv */
+@media print {
+  @page {
+    size: letter;
+    margin: 12mm 14mm;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #0a0a0a !important;
+    font-size: 10.5pt !important;
+    line-height: 1.45 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    overflow: visible !important;
+  }
+
+  .no-print,
+  header,
+  footer,
+  nav,
+  [data-sonner-toaster] {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-avoid-break {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  a {
+    color: #0a0a0a !important;
+    text-decoration: none !important;
+  }
+
+  * {
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    text-shadow: none !important;
+  }
+}

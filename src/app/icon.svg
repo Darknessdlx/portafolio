@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <radialGradient id="indigoGlow" cx="78%" cy="22%" r="75%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.55" />
+      <stop offset="45%" stop-color="#4F46E5" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.65" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0.5" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#000000" />
+  <rect width="64" height="64" rx="14" fill="url(#indigoGlow)" />
+  <rect x="1" y="1" width="62" height="62" rx="13" stroke="url(#rim)" stroke-width="1.5" />
+  <text
+    x="31"
+    y="42"
+    text-anchor="middle"
+    fill="#FFFFFF"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="30"
+    font-weight="400"
+    letter-spacing="-1.5"
+  >BB</text>
+  <circle cx="51" cy="14" r="3" fill="#6366F1" />
+</svg>
