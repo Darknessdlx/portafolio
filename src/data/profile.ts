@@ -17,8 +17,8 @@ export const profile: ProfileData = {
     en: 'Open to Work · On-site, Hybrid, or Remote',
   },
   targetLocations: {
-    es: 'Puebla · Monterrey · Remoto',
-    en: 'Puebla · Monterrey · Remote',
+    es: 'Puebla · CDMX · Monterrey · Remoto',
+    en: 'Puebla · CDMX · Monterrey · Remote',
   },
   headline: {
     es: 'Full-Stack & AI Software Engineer | TypeScript, Next.js, React, Node.js, AWS & SQL',
@@ -46,8 +46,8 @@ export const profile: ProfileData = {
       en: 'Alongside enterprise work, I ship end-to-end products tackling demanding systems problems: DocOps Copilot (Top 30 in the Código Facilito Hackathon Powered by AWS, orchestrating 11 AWS services, <400ms SHA-256 caching, and 231 passing Vitest tests), the commercial Kick System ecosystem (offline-first Tauri v2 + Rust + SQLite WAL desktop suite with 250 Hz controller polling, Ed25519 signed licensing, and Expo mobile companion), plus production web products like Dojang Control and Silbato Pro.',
     },
     {
-      es: 'Actualmente curso Ingeniería en Software en Hybridge University (2025–2027), completé el programa Oracle Next Education (ONE) en Alura Latam y cuento con 5 certificaciones verificables en React, TypeScript, JavaScript moderno y Back-End. Busco integrarme a un equipo de ingeniería exigente en Puebla, Monterrey o en modalidad remota.',
-      en: 'I am currently pursuing a B.S. in Software Engineering at Hybridge University (2025–2027), completed the Oracle Next Education (ONE) program at Alura Latam, and hold 5 verifiable credentials across React, TypeScript, modern JavaScript, and Back-End development. I am ready to join a high-bar engineering team in Puebla, Monterrey, or remotely.',
+      es: 'Actualmente curso Ingeniería en Software en Hybridge University (2025–2027), completé el programa Oracle Next Education (ONE) en Alura Latam y cuento con 5 certificaciones verificables en React, TypeScript, JavaScript moderno y Back-End. Busco integrarme a un equipo de ingeniería exigente en Puebla, CDMX, Monterrey o en modalidad remota.',
+      en: 'I am currently pursuing a B.S. in Software Engineering at Hybridge University (2025–2027), completed the Oracle Next Education (ONE) program at Alura Latam, and hold 5 verifiable credentials across React, TypeScript, modern JavaScript, and Back-End development. I am ready to join a high-bar engineering team in Puebla, Mexico City (CDMX), Monterrey, or remotely.',
     },
   ],
   engineeringPrinciples: [
@@ -229,8 +229,8 @@ export const profile: ProfileData = {
         en: 'Open to Work · ATS Resume',
       },
       title: {
-        es: 'Puebla · Monterrey · Remoto',
-        en: 'Puebla · Monterrey · Remote',
+        es: 'Puebla · CDMX · Monterrey · Remoto',
+        en: 'Puebla · CDMX · Monterrey · Remote',
       },
       description: {
         es: 'Modalidad presencial, híbrida o remota. Descarga o imprime el CV en formato ATS.',

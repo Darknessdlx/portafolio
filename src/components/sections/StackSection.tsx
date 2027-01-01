@@ -255,8 +255,8 @@ export function AboutAvailabilityCta() {
             </h2>
             <p className="mt-3 max-w-[52ch] text-sm leading-relaxed text-foreground-secondary sm:text-[15px]">
               {t({
-                es: 'Disponible para posiciones Full-Stack, Frontend/Backend TypeScript o AI Engineering en Puebla, Monterrey o 100% remoto.',
-                en: 'Available for Full-Stack, TypeScript Frontend/Backend, or AI Engineering roles in Puebla, Monterrey, or 100% remote.',
+                es: 'Disponible para posiciones Full-Stack, Frontend/Backend TypeScript o AI Engineering en Puebla, CDMX, Monterrey o 100% remoto.',
+                en: 'Available for Full-Stack, TypeScript Frontend/Backend, or AI Engineering roles in Puebla, Mexico City (CDMX), Monterrey, or 100% remote.',
               })}
             </p>
           </div>

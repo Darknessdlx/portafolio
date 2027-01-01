@@ -111,8 +111,8 @@ export const uiCopy = {
     stackHeading: { es: 'Stack & Capacidades', en: 'Stack & Capabilities' },
     languagesHeading: { es: 'Idiomas', en: 'Languages' },
     availabilityCta: {
-      es: 'Disponible para integrarme de inmediato en Puebla, Monterrey o Remoto.',
-      en: 'Immediately available for on-site, hybrid, or remote roles in Puebla, Monterrey, or Remote.',
+      es: 'Disponible para integrarme de inmediato en Puebla, CDMX, Monterrey o Remoto.',
+      en: 'Immediately available for on-site, hybrid, or remote roles in Puebla, Mexico City (CDMX), Monterrey, or Remote.',
     },
   },
   contact: {

@@ -93,11 +93,11 @@ const PRIMARY_NAV_ITEMS: PrimaryNavItem[] = [
       en: 'Open to Full-Stack & AI roles',
     },
     previewDescription: {
-      es: 'Disponible para equipos en Puebla, Monterrey o Remoto. Respuesta directa en menos de 24 horas.',
-      en: 'Available for teams in Puebla, Monterrey, or Remote. Direct reply within 24 hours.',
+      es: 'Disponible para equipos en Puebla, CDMX, Monterrey o Remoto. Respuesta directa en menos de 24 horas.',
+      en: 'Available for teams in Puebla, Mexico City (CDMX), Monterrey, or Remote. Direct reply within 24 hours.',
     },
     accentColor: '#10B981',
-    meta: { es: 'Puebla · Monterrey · Remoto', en: 'Puebla · Monterrey · Remote' },
+    meta: { es: 'Puebla · CDMX · Monterrey · Remoto', en: 'Puebla · CDMX · Monterrey · Remote' },
   },
 ];
 
@@ -642,8 +642,8 @@ export function SpatialMenu() {
                         en: 'Open to Full-Stack & AI roles',
                       },
                       description: {
-                        es: 'Disponible para equipos en Puebla, Monterrey o en modalidad remota. Respuesta directa en menos de 24 horas.',
-                        en: 'Available for teams in Puebla, Monterrey, or remote roles. Direct reply within 24 hours.',
+                        es: 'Disponible para equipos en Puebla, CDMX, Monterrey o en modalidad remota. Respuesta directa en menos de 24 horas.',
+                        en: 'Available for teams in Puebla, Mexico City (CDMX), Monterrey, or remote roles. Direct reply within 24 hours.',
                       },
                       accentColor: '#6366F1',
                     })
